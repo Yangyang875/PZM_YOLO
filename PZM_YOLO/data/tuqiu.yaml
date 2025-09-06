@@ -1,0 +1,10 @@
+train: F:\Run\yolov5\yolov5\yolov5\tuqiu\dataSet_path\train.txt
+val: F:\Run\yolov5\yolov5\yolov5\tuqiu\dataSet_path\val.txt
+
+nc: 1
+
+names:
+  0: ZM
+
+runs:
+  save_dir: yolov5/

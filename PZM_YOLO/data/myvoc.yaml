@@ -1,0 +1,6 @@
+train: D:\yolo\yolov5-7.0\yolov5-7.0\VOCData\dataSet_path\train.txt
+val: D:\yolo\yolov5-7.0\yolov5-7.0\VOCData\dataSet_path\val.txt
+
+nc: 3
+
+names: ["with_mask", "without_mask", "mask_weared_incorrect"]
